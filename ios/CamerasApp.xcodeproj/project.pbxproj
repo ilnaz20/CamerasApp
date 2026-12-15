@@ -1,0 +1,292 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		54D6DB1CABDFF756A5B341BD /* CamerasApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2331B0AA407C968FD59A99A9 /* CamerasApp.swift */; };
+		E2F63D08EAF79738E127F61B /* AppConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9CDD4F03DD2EBF8460B36B60 /* AppConfig.swift */; };
+		6CFA6C7A035E137A5D0B029F /* WebView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CD5178AD4314501BED35024 /* WebView.swift */; };
+		41DF3578DEA44B7B3A44B482 /* SettingsSheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4A80FA44F65551B5742CE2D7 /* SettingsSheetView.swift */; };
+		8FBB7BC7FD75ED95FB585341 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9FDC571D752DEAB0C03B3276 /* ContentView.swift */; };
+		5BD108879B0101A267B90168 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 95579035548A8E03DBDCEA52 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		647492D9FE9EB4ACF5B123B2 /* CamerasApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = CamerasApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		2331B0AA407C968FD59A99A9 /* CamerasApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "CamerasApp.swift"; sourceTree = "<group>"; };
+		9CDD4F03DD2EBF8460B36B60 /* AppConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "AppConfig.swift"; sourceTree = "<group>"; };
+		0CD5178AD4314501BED35024 /* WebView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "WebView.swift"; sourceTree = "<group>"; };
+		4A80FA44F65551B5742CE2D7 /* SettingsSheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SettingsSheetView.swift"; sourceTree = "<group>"; };
+		9FDC571D752DEAB0C03B3276 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ContentView.swift"; sourceTree = "<group>"; };
+		95579035548A8E03DBDCEA52 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = "Assets.xcassets"; sourceTree = "<group>"; };
+		188A07461D1DE6DBE7E20639 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = "Info.plist"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		97035A3F20EC2B2B5B7F6F88 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		64CD4B32A273396B2C2C6F8A = {
+			isa = PBXGroup;
+			children = (
+				3C6972B87072815DB27CF295 /* CamerasApp */,
+				8D58588BFC6B4FE887231ED0 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		8D58588BFC6B4FE887231ED0 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				647492D9FE9EB4ACF5B123B2 /* CamerasApp.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		3C6972B87072815DB27CF295 /* CamerasApp */ = {
+			isa = PBXGroup;
+			children = (
+				2331B0AA407C968FD59A99A9 /* CamerasApp.swift */,
+				188A07461D1DE6DBE7E20639 /* Info.plist */,
+				95579035548A8E03DBDCEA52 /* Assets.xcassets */,
+				C1315C7F4E2D452DE196126D /* Services */,
+				52B2613456F63E25CEBC06B0 /* Views */,
+			);
+			path = CamerasApp;
+			sourceTree = "<group>";
+		};
+		C1315C7F4E2D452DE196126D /* Services */ = {
+			isa = PBXGroup;
+			children = (
+				9CDD4F03DD2EBF8460B36B60 /* AppConfig.swift */,
+			);
+			path = Services;
+			sourceTree = "<group>";
+		};
+		52B2613456F63E25CEBC06B0 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				0CD5178AD4314501BED35024 /* WebView.swift */,
+				4A80FA44F65551B5742CE2D7 /* SettingsSheetView.swift */,
+				9FDC571D752DEAB0C03B3276 /* ContentView.swift */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		487394E132429BB05C5C738C /* CamerasApp */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 78AE7A5BF6F02240286B24ED /* Build configuration list for PBXNativeTarget "CamerasApp" */;
+			buildPhases = (
+				69C5E573D8E7548B675692A7 /* Sources */,
+				97035A3F20EC2B2B5B7F6F88 /* Frameworks */,
+				48C427217924AFB7FAB10B56 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = CamerasApp;
+			productName = CamerasApp;
+			productReference = 647492D9FE9EB4ACF5B123B2 /* CamerasApp.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		88319D7CA0EB4E1DF74125ED /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastUpgradeCheck = 1500;
+				TargetAttributes = {
+					487394E132429BB05C5C738C = {
+						CreatedOnToolsVersion = 15.0;
+						DevelopmentTeam = NVNR4HSB3A;
+					};
+				};
+			};
+			buildConfigurationList = F4954D9EC18AA15B840C6793 /* Build configuration list for PBXProject "CamerasApp" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 64CD4B32A273396B2C2C6F8A;
+			productRefGroup = 8D58588BFC6B4FE887231ED0 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				487394E132429BB05C5C738C /* CamerasApp */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		48C427217924AFB7FAB10B56 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5BD108879B0101A267B90168 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		69C5E573D8E7548B675692A7 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				54D6DB1CABDFF756A5B341BD /* CamerasApp.swift in Sources */,
+				E2F63D08EAF79738E127F61B /* AppConfig.swift in Sources */,
+				6CFA6C7A035E137A5D0B029F /* WebView.swift in Sources */,
+				41DF3578DEA44B7B3A44B482 /* SettingsSheetView.swift in Sources */,
+				8FBB7BC7FD75ED95FB585341 /* ContentView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		2D5252865881A2BD1DB9FD55 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		205D5E25A40FFCA6B6494899 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+			name = Release;
+		};
+		0CD8367518428D282DD4DE93 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NVNR4HSB3A;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CamerasApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ilnaz.CamerasApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		96D6448E46D0E3618F1D379E /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = NVNR4HSB3A;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = CamerasApp/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.ilnaz.CamerasApp;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		F4954D9EC18AA15B840C6793 /* Build configuration list for PBXProject "CamerasApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				2D5252865881A2BD1DB9FD55 /* Debug */,
+				205D5E25A40FFCA6B6494899 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		78AE7A5BF6F02240286B24ED /* Build configuration list for PBXNativeTarget "CamerasApp" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0CD8367518428D282DD4DE93 /* Debug */,
+				96D6448E46D0E3618F1D379E /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+	};
+	rootObject = 88319D7CA0EB4E1DF74125ED /* Project object */;
+}
